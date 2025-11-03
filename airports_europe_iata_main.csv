@@ -1,0 +1,182 @@
+iata,icao,name,city,country,alt_names
+FCO,LIRF,Rome Fiumicino Airport,Rome,Italy,Roma|Fiumicino|Leonardo da Vinci
+CIA,LIRA,Rome Ciampino Airport,Rome,Italy,Roma|Ciampino
+MXP,LIMC,Milan Malpensa Airport,Milan,Italy,Milano|Malpensa
+LIN,LIML,Milan Linate Airport,Milan,Italy,Milano|Linate
+BGY,LIME,Orio al Serio International Airport,Bergamo,Italy,Milano Bergamo|Orio al Serio
+VCE,LIPZ,Venice Marco Polo Airport,Venice,Italy,Venezia|Marco Polo
+TSF,LIPH,Treviso Antonio Canova Airport,Treviso,Italy,Treviso|Canova
+VRN,LIPX,Verona Villafranca Airport,Verona,Italy,Verona|Valerio Catullo|Villafranca
+BLQ,LIPE,Bologna Guglielmo Marconi Airport,Bologna,Italy,Bologna|G. Marconi|Guglielmo Marconi
+FLR,LIRQ,Florence Airport,Florence,Italy,Firenze|Peretola|Amerigo Vespucci|A. Vespucci
+PSA,LIRP,Pisa International Airport,Pisa,Italy,Pisa|Galileo Galilei
+GOA,LIMJ,Genoa Cristoforo Colombo Airport,Genoa,Italy,Genova|Cristoforo Colombo
+TRN,LIMF,Turin Airport,Turin,Italy,Torino|Caselle
+TRS,LIPQ,Trieste – Friuli Venezia Giulia Airport,Trieste,Italy,Ronchi dei Legionari|Trieste
+NAP,LIRN,Naples International Airport,Naples,Italy,Napoli|Capodichino
+BRI,LIBD,Bari Karol Wojtyła Airport,Bari,Italy,Bari|Palese|Karol Wojtyła
+BDS,LIBR,Brindisi Airport,Brindisi,Italy,Brindisi|Salento
+PMO,LICJ,Palermo Falcone–Borsellino Airport,Palermo,Italy,Palermo|Punta Raisi|Falcone e Borsellino
+TPS,LICT,Trapani–Birgi Airport,Trapani,Italy,Trapani|Birgi|Vincenzo Florio
+CTA,LICC,Catania Fontanarossa Airport,Catania,Italy,Catania|Fontanarossa|Vincenzo Bellini
+REG,LICR,Reggio Calabria Airport,Reggio Calabria,Italy,Reggio Calabria|Tito Minniti
+SUF,LICA,Lamezia Terme International Airport,Lamezia Terme,Italy,Lamezia Terme|Sant'Eufemia
+AHO,LIEA,Alghero–Fertilia Airport,Alghero,Italy,Alghero|Fertilia|Riviera del Corallo
+CAG,LIEE,Cagliari Elmas Airport,Cagliari,Italy,Cagliari|Elmas|Mario Mameli
+OLB,LIEO,Olbia Costa Smeralda Airport,Olbia,Italy,Olbia|Costa Smeralda
+PMF,LIMP,Parma Airport,Parma,Italy,Parma|Giuseppe Verdi
+PEG,LIRZ,Perugia San Francesco d'Assisi Airport,Perugia,Italy,Perugia|San Francesco d'Assisi|Umbria
+AOI,LIPY,Ancona Falconara Airport,Ancona,Italy,Ancona|Falconara|Raffaello Sanzio
+RMI,LIPR,Rimini Federico Fellini Airport,Rimini,Italy,Rimini|Federico Fellini|Miramare
+PSR,LIBP,Pescara Abruzzo Airport,Pescara,Italy,Pescara|Abruzzo
+CUF,LIMZ,Cuneo International Airport,Cuneo,Italy,Cuneo|Levaldigi
+VBS,LIPO,Brescia Montichiari Airport,Brescia,Italy,Brescia|Montichiari|Gabriele D'Annunzio
+BZO,LIPB,Bolzano Airport,Bolzano,Italy,Bolzano|Bozen
+EBA,LIRJ,Elba Marina di Campo Airport,Elba,Italy,Isola d'Elba|Marina di Campo
+CDG,LFPG,Paris Charles de Gaulle Airport,Paris,France,Roissy|Charles de Gaulle
+ORY,LFPO,Paris Orly Airport,Paris,France,Orly
+BVA,LFOB,Paris Beauvais–Tillé Airport,Beauvais,France,Beauvais
+NCE,LFMN,Nice Côte d'Azur Airport,Nice,France,Nice
+MRS,LFML,Marseille Provence Airport,Marseille,France,Marseille
+LYS,LFLL,Lyon–Saint Exupéry Airport,Lyon,France,Saint-Exupéry|Lione
+TLS,LFBO,Toulouse–Blagnac Airport,Toulouse,France,Blagnac
+BOD,LFBD,Bordeaux–Mérignac Airport,Bordeaux,France,Mérignac
+NTE,LFRS,Nantes Atlantique Airport,Nantes,France,Nantes
+LIL,LFQQ,Lille Airport,Lille,France,Lesquin
+RNS,LFRN,Rennes–Saint-Jacques Airport,Rennes,France,Saint-Jacques
+FRA,EDDF,Frankfurt Airport,Frankfurt,Germany,Frankfurt Main
+MUC,EDDM,Munich Airport,Munich,Germany,München
+BER,EDDB,Berlin Brandenburg Airport,Berlin,Germany,BER|Willy Brandt
+DUS,EDDL,Düsseldorf Airport,Düsseldorf,Germany,Duesseldorf
+CGN,EDDK,Cologne Bonn Airport,Cologne,Germany,Köln Bonn
+HAM,EDDH,Hamburg Airport,Hamburg,Germany,Helmut Schmidt
+STR,EDDS,Stuttgart Airport,Stuttgart,Germany,Stuttgart
+NUE,EDDN,Nuremberg Airport,Nuremberg,Germany,Nürnberg
+LEJ,EDDP,Leipzig/Halle Airport,Leipzig,Germany,Halle Leipzig
+HAJ,EDDV,Hannover Airport,Hanover,Germany,Hannover
+HHN,EDFH,Frankfurt–Hahn Airport,Hahn,Germany,Hahn
+LHR,EGLL,London Heathrow Airport,London,United Kingdom,Heathrow
+LGW,EGKK,London Gatwick Airport,London,United Kingdom,Gatwick
+STN,EGSS,London Stansted Airport,London,United Kingdom,Stansted
+LTN,EGGW,London Luton Airport,London,United Kingdom,Luton
+LCY,EGLC,London City Airport,London,United Kingdom,City Airport
+SEN,EGMC,London Southend Airport,London,United Kingdom,Southend
+MAN,EGCC,Manchester Airport,Manchester,United Kingdom,Manchester
+BHX,EGBB,Birmingham Airport,Birmingham,United Kingdom,Birmingham
+EDI,EGPH,Edinburgh Airport,Edinburgh,United Kingdom,Edinburgh
+GLA,EGPF,Glasgow Airport,Glasgow,United Kingdom,Glasgow
+BRS,EGGD,Bristol Airport,Bristol,United Kingdom,Bristol
+NCL,EGNT,Newcastle Airport,Newcastle,United Kingdom,Newcastle
+LPL,EGGP,Liverpool John Lennon Airport,Liverpool,United Kingdom,Liverpool
+EMA,EGNX,East Midlands Airport,Nottingham,United Kingdom,East Midlands
+MAD,LEMD,Adolfo Suárez Madrid–Barajas Airport,Madrid,Spain,Barajas
+BCN,LEBL,Barcelona–El Prat Airport,Barcelona,Spain,El Prat
+PMI,LEPA,Palma de Mallorca Airport,Palma de Mallorca,Spain,Palma
+AGP,LEMG,Málaga–Costa del Sol Airport,Málaga,Spain,Malaga
+ALC,LEAL,Alicante–Elche Airport,Alicante,Spain,Alicante
+VLC,LEVC,Valencia Airport,Valencia,Spain,Valencia
+SVQ,LEZL,Seville Airport,Seville,Spain,Sevilla
+BIO,LEBB,Bilbao Airport,Bilbao,Spain,Bilbao
+LPA,GCLP,Gran Canaria Airport,Gran Canaria,Spain,Las Palmas
+TFS,GCTS,Tenerife South Airport,Tenerife,Spain,Reina Sofía
+TFN,GCXO,Tenerife North Airport,Tenerife,Spain,Los Rodeos
+ACE,GCRR,Lanzarote Airport,Arrecife,Spain,Lanzarote
+FUE,GCFV,Fuerteventura Airport,Fuerteventura,Spain,Fuerteventura
+IBZ,LEIB,Ibiza Airport,Ibiza,Spain,Ibiza
+MAH,LEMH,Menorca Airport,Menorca,Spain,Mahon
+SCQ,LEST,Santiago de Compostela Airport,Santiago,Spain,Santiago
+ZAZ,LEZG,Zaragoza Airport,Zaragoza,Spain,Zaragoza
+AMS,EHAM,Amsterdam Schiphol Airport,Amsterdam,Netherlands,Schiphol
+RTM,EHRD,Rotterdam The Hague Airport,Rotterdam,Netherlands,Rotterdam The Hague
+EIN,EHEH,Eindhoven Airport,Eindhoven,Netherlands,Eindhoven
+BRU,EBBR,Brussels Airport,Brussels,Belgium,Zaventem
+CRL,EBCI,Brussels South Charleroi Airport,Charleroi,Belgium,Charleroi
+LGG,EBLG,Liège Airport,Liège,Belgium,Liege
+ZRH,LSZH,Zurich Airport,Zurich,Switzerland,Zürich
+GVA,LSGG,Geneva Airport,Geneva,Switzerland,Genève
+BSL,LFSB,EuroAirport Basel–Mulhouse–Freiburg,Basel,Switzerland,Basel Mulhouse Freiburg
+VIE,LOWW,Vienna International Airport,Vienna,Austria,Wien Schwechat
+SZG,LOWS,Salzburg Airport,Salzburg,Austria,Salzburg
+INN,LOWI,Innsbruck Airport,Innsbruck,Austria,Innsbruck
+GRZ,LOWG,Graz Airport,Graz,Austria,Graz
+LNZ,LOWL,Linz Airport,Linz,Austria,Linz
+KLU,LOWK,Klagenfurt Airport,Klagenfurt,Austria,Klagenfurt
+LIS,LPPT,Humberto Delgado Airport,Lisbon,Portugal,Lisboa
+OPO,LPPR,Francisco Sá Carneiro Airport,Porto,Portugal,Porto
+FAO,LPFR,Faro Airport,Faro,Portugal,Faro
+FNC,LPMA,Madeira Airport,Funchal,Portugal,Funchal
+PDL,LPPD,João Paulo II Airport,Ponta Delgada,Portugal,Ponta Delgada
+ATH,LGAV,Athens International Airport,Athens,Greece,Eleftherios Venizelos
+SKG,LGTS,Thessaloniki Airport,Thessaloniki,Greece,Makedonia
+HER,LGIR,Heraklion Airport,Heraklion,Greece,Nikos Kazantzakis
+CHQ,LGSA,Chania Airport,Chania,Greece,Daskalogiannis
+RHO,LGRP,Rhodes Airport,Rhodes,Greece,Diagoras
+JTR,LGSR,Santorini Airport,Santorini,Greece,Thira
+JMK,LGMK,Mykonos Airport,Mykonos,Greece,Mykonos
+CFU,LGKR,Corfu Airport,Corfu,Greece,Ioannis Kapodistrias
+ZTH,LGZA,Zakynthos Airport,Zakynthos,Greece,Zante
+KGS,LGKO,Kos Airport,Kos,Greece,Hippocrates
+EFL,LGPZ,Kefalonia Airport,Kefalonia,Greece,Argostoli
+DUB,EIDW,Dublin Airport,Dublin,Ireland,Dublin
+SNN,EINN,Shannon Airport,Shannon,Ireland,Shannon
+ORK,EICK,Cork Airport,Cork,Ireland,Cork
+CPH,EKCH,Copenhagen Airport,Copenhagen,Denmark,København Kastrup
+BLL,EKBI,Billund Airport,Billund,Denmark,Billund
+AAL,EKYT,Aalborg Airport,Aalborg,Denmark,Aalborg
+ARN,ESSA,Stockholm Arlanda Airport,Stockholm,Sweden,Arlanda
+BMA,ESSB,Stockholm Bromma Airport,Stockholm,Sweden,Bromma
+GOT,ESGG,Gothenburg Landvetter Airport,Gothenburg,Sweden,Landvetter
+MMX,ESMS,Malmö Airport,Malmö,Sweden,Sturup
+OSL,ENGM,Oslo Gardermoen Airport,Oslo,Norway,Gardermoen
+BGO,ENBR,Bergen Airport,Bergen,Norway,Flesland
+SVG,ENZV,Stavanger Airport,Stavanger,Norway,Sola
+TRD,ENVA,Trondheim Airport,Trondheim,Norway,Værnes
+TOS,ENTC,Tromsø Airport,Tromsø,Norway,Langnes
+HEL,EFHK,Helsinki Airport,Helsinki,Finland,Vantaa
+OUL,EFOU,Oulu Airport,Oulu,Finland,Oulu
+TMP,EFTP,Tampere–Pirkkala Airport,Tampere,Finland,Pirkkala
+WAW,EPWA,Warsaw Chopin Airport,Warsaw,Poland,Okęcie
+WMI,EPMO,Warsaw Modlin Airport,Warsaw,Poland,Modlin
+KRK,EPKK,Kraków John Paul II Airport,Kraków,Poland,Balice
+GDN,EPGD,Gdańsk Lech Wałęsa Airport,Gdańsk,Poland,Gdansk
+WRO,EPWR,Wrocław Airport,Wrocław,Poland,Strachowice
+KTW,EPKT,Katowice Airport,Katowice,Poland,Pyrzowice
+POZ,EPPO,Poznań–Ławica Airport,Poznań,Poland,Lawica
+RZE,EPRZ,Rzeszów–Jasionka Airport,Rzeszów,Poland,Jasionka
+PRG,LKPR,Václav Havel Airport Prague,Prague,Czech Republic,Praha Ruzyně
+BUD,LHBP,Budapest Ferenc Liszt International Airport,Budapest,Hungary,Ferihegy
+OTP,LROP,Bucharest Henri Coandă International Airport,Bucharest,Romania,Otopeni
+CLJ,LRCL,Cluj International Airport,Cluj-Napoca,Romania,Cluj
+TSR,LRTR,Timișoara Traian Vuia International Airport,Timișoara,Romania,Timisoara
+IAS,LRIA,Iași International Airport,Iași,Romania,Iasi
+SOF,LBSF,Sofia Airport,Sofia,Bulgaria,Sofia
+VAR,LBWN,Varna Airport,Varna,Bulgaria,Varna
+BOJ,LBBG,Burgas Airport,Burgas,Bulgaria,Bourgas
+PDV,LBPD,Plovdiv Airport,Plovdiv,Bulgaria,Plovdiv
+ZAG,LDZA,Zagreb Airport,Zagreb,Croatia,Franjo Tuđman
+SPU,LDSP,Split Airport,Split,Croatia,Split
+DBV,LDDU,Dubrovnik Airport,Dubrovnik,Croatia,Dubrovnik
+ZAD,LDZD,Zadar Airport,Zadar,Croatia,Zadar
+PUY,LDPL,Pula Airport,Pula,Croatia,Pola
+LJU,LJLJ,Ljubljana Jože Pučnik Airport,Ljubljana,Slovenia,Brnik
+BTS,LZIB,Bratislava Airport,Bratislava,Slovakia,M. R. Štefánik
+KSC,LZKZ,Košice International Airport,Košice,Slovakia,Kosice
+VNO,EYVI,Vilnius Airport,Vilnius,Lithuania,Vilnius
+KUN,EYKA,Kaunas Airport,Kaunas,Lithuania,Kaunas
+PLQ,EYPA,Palanga Airport,Palanga,Lithuania,Palanga
+RIX,EVRA,Riga International Airport,Riga,Latvia,Riga
+TLL,EETN,Tallinn Airport,Tallinn,Estonia,Lennart Meri
+KEF,BIKF,Keflavík International Airport,Reykjanesbær,Iceland,Keflavik
+RKV,BIRK,Reykjavík Airport,Reykjavík,Iceland,Reykjavik Domestic
+MLA,LMML,Malta International Airport,Luqa,Malta,Malta
+LCA,LCLK,Larnaca International Airport,Larnaca,Cyprus,Larnaka
+PFO,LCPH,Paphos International Airport,Paphos,Cyprus,Pafos
+LUX,ELLX,Luxembourg Airport,Luxembourg,Luxembourg,Findel
+BEG,LYBE,Belgrade Nikola Tesla Airport,Belgrade,Serbia,Beograd
+INI,LYNI,Niš Constantine the Great Airport,Niš,Serbia,Nis
+SJJ,LQSA,Sarajevo International Airport,Sarajevo,Bosnia and Herzegovina,Sarajevo
+SKP,LWSK,Skopje International Airport,Skopje,North Macedonia,Skopje
+OHD,LWOH,Ohrid St. Paul the Apostle Airport,Ohrid,North Macedonia,Ohrid
+TIA,LATI,Tirana International Airport,Tirana,Albania,Nënë Tereza|Mother Teresa
+TGD,LYPG,Podgorica Airport,Podgorica,Montenegro,Podgorica
+TIV,LYTV,Tivat Airport,Tivat,Montenegro,Tivat
